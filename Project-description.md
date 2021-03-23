@@ -1,7 +1,3 @@
-# Online Gaming Management System
-
-## Project description
-
 The goal of the system is to manage teams of users participating to eSports competitions.
 The system should allow to track the different team members with their records and statistics depending on different online games.
 It should also allow to manage the teams and their results in the competitions against other teams.
