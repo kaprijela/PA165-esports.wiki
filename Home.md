@@ -7,3 +7,7 @@ Competitions with other teams can be set in some location together with prizes a
 History of all the results can be seen by the users with the best teams according to different games and statistics.
 
 
+class diagram:
+![](https://drive.google.com/file/d/130vLlxObzovZ9q3LaO1DxIENzOUuFSRb/view?usp=sharing)
+
+use case:
