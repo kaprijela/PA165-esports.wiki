@@ -1,4 +1,4 @@
-![https://drive.google.com/file/d/130vLlxObzovZ9q3LaO1DxIENzOUuFSRb/view?usp=sharing](asfd)## Project description
+## Project description
 
 The goal of the system is to manage teams of users participating to eSports competitions.
 The system should allow to track the different team members with their records and statistics depending on different online games.
@@ -8,6 +8,6 @@ History of all the results can be seen by the users with the best teams accordin
 
 
 class diagram:
-https://drive.google.com/file/d/130vLlxObzovZ9q3LaO1DxIENzOUuFSRb/view?usp=sharing
+![https://drive.google.com/file/d/130vLlxObzovZ9q3LaO1DxIENzOUuFSRb/view?usp=sharing](asfd)
 
 use case:
