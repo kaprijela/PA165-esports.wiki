@@ -8,6 +8,6 @@ History of all the results can be seen by the users with the best teams accordin
 
 
 class diagram:
-![ok](https://drive.google.com/file/d/130vLlxObzovZ9q3LaO1DxIENzOUuFSRb/view?usp=sharing)
+https://drive.google.com/file/d/130vLlxObzovZ9q3LaO1DxIENzOUuFSRb/view?usp=sharing
 
 use case:
