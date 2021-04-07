@@ -1,3 +1,5 @@
+# 23. Online Gaming Management System
+
 ## Project description
 
 The goal of the system is to manage teams of users participating to eSports competitions.
@@ -6,8 +8,4 @@ It should also allow to manage the teams and their results in the competitions a
 Competitions with other teams can be set in some location together with prizes and score results from all the participants.
 History of all the results can be seen by the users with the best teams according to different games and statistics.
 
-
-class diagram:
-https://drive.google.com/file/d/130vLlxObzovZ9q3LaO1DxIENzOUuFSRb/view?usp=sharing
-
-use case:
+For diagrams and comments related to the 1st milestone, see wiki page for [Milestone 1](https://github.com/kaprijela/PA165-esports/wiki/Milestone-1).
