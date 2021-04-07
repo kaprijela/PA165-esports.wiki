@@ -1,4 +1,4 @@
-# Milestone 1
+> _(information related to Milestone 1)_
 
 ## Use case diagram
 ![Use case diagram](https://github.com/kaprijela/PA165-esports/blob/main/images/milestone1/usecase-diagram.jpg?raw=true)
@@ -11,5 +11,4 @@
 
 ### Class diagram
 ![Class diagram](https://github.com/kaprijela/PA165-esports/blob/main/images/milestone1/class-diagram.jpg?raw=true)
-
 
