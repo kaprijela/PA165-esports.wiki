@@ -8,4 +8,4 @@ It should also allow to manage the teams and their results in the competitions a
 Competitions with other teams can be set in some location together with prizes and score results from all the participants.
 History of all the results can be seen by the users with the best teams according to different games and statistics.
 
-For diagrams and comments related to the 1st milestone, see wiki page for [Milestone 1](https://github.com/kaprijela/PA165-esports/wiki/Milestone-1).
+For diagrams and comments related to the 1st milestone, see wiki page for [Use cases and entities](https://github.com/kaprijela/PA165-esports/wiki/Use-cases-and-entities).
