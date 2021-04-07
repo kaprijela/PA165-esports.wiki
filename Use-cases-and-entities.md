@@ -10,5 +10,5 @@
 - `MatchRecord` represents the score record for one player, playing on behalf of a single team, engaging in a single match as part of a single competition. 
 
 ### Class diagram
-![Class diagram](https://github.com/kaprijela/PA165-esports/blob/main/images/milestone1/class-diagram.jpg?raw=true)
+![Class diagram](https://github.com/kaprijela/PA165-esports/blob/main/images/milestone1/class-diagram1.jpg?raw=true)
 
